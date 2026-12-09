@@ -1,0 +1,49 @@
+{
+  "writer": "Writer B",
+  "val": {
+    "accuracy": 0.6585820895522388,
+    "balanced_accuracy": 0.5,
+    "macro_f1": 0.39707536557930256,
+    "support_per_scribe": [
+      183,
+      353
+    ],
+    "recall_per_scribe": [
+      0.0,
+      1.0
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        183
+      ],
+      [
+        0,
+        353
+      ]
+    ]
+  },
+  "test": {
+    "accuracy": 0.6934046345811051,
+    "balanced_accuracy": 0.5,
+    "macro_f1": 0.4094736842105263,
+    "support_per_scribe": [
+      172,
+      389
+    ],
+    "recall_per_scribe": [
+      0.0,
+      1.0
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        172
+      ],
+      [
+        0,
+        389
+      ]
+    ]
+  }
+}

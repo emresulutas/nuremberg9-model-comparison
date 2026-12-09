@@ -1,0 +1,28 @@
+{
+  "stage": "swin_tiny",
+  "seed": 42,
+  "started_utc": "2026-12-02T11:30:23.103786+00:00",
+  "elapsed_seconds": 1510.2383194565773,
+  "gpu_ids": [
+    2
+  ],
+  "command": [
+    "/HDD2/esulutas/envs/churro-comparison/bin/python",
+    "-B",
+    "/home/esulutas/churro-nuremberg-comparison/marven/baseline.py",
+    "--model",
+    "swin_tiny",
+    "--cache-dir",
+    "/home/esulutas/churro-nuremberg-comparison/cache/marven-lines",
+    "--out",
+    "/home/esulutas/churro-nuremberg-comparison/cache/marven-paper/seed-42/swin_tiny",
+    "--input-view",
+    "whole_line",
+    "--device",
+    "cuda",
+    "--seed",
+    "42"
+  ],
+  "status": "completed",
+  "returncode": 0
+}

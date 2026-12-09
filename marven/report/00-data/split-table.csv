@@ -1,0 +1,3 @@
+Writer,Train lines,Val lines,Test lines,Train pages,Val pages,Test pages
+Writer A,701,183,172,17,4,4
+Writer B,1652,353,389,39,8,9

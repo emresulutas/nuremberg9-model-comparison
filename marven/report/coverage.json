@@ -1,0 +1,130 @@
+{
+  "seed": 42,
+  "input_view": "original_whole_line",
+  "requirements": [
+    {
+      "artifact": "00-data/split-table.png",
+      "present": true
+    },
+    {
+      "artifact": "00-data/counts_draws_weights.png",
+      "present": true
+    },
+    {
+      "artifact": "00-blocks/block-comparison.png",
+      "present": true
+    },
+    {
+      "artifact": "02-model-comparison/final-result.png",
+      "present": true
+    },
+    {
+      "artifact": "02-model-comparison/line-model-error-overlap.png",
+      "present": true
+    },
+    {
+      "artifact": "03-resnet18-vs-churro/which-model-was-correct.png",
+      "present": true
+    },
+    {
+      "artifact": "01-models/resnet18/training-curves.png",
+      "present": true
+    },
+    {
+      "artifact": "01-models/resnet18/test-confusion-matrix.png",
+      "present": true
+    },
+    {
+      "artifact": "01-models/resnet18/test-recall.png",
+      "present": true
+    },
+    {
+      "artifact": "01-models/resnet18/line-scores-by-writer.png",
+      "present": true
+    },
+    {
+      "artifact": "01-models/resnet18/common-line-errors.png",
+      "present": true
+    },
+    {
+      "artifact": "01-models/resnet18/line-confidence-and-pages.png",
+      "present": true
+    },
+    {
+      "artifact": "01-models/resnet50/training-curves.png",
+      "present": true
+    },
+    {
+      "artifact": "01-models/resnet50/test-confusion-matrix.png",
+      "present": true
+    },
+    {
+      "artifact": "01-models/resnet50/test-recall.png",
+      "present": true
+    },
+    {
+      "artifact": "01-models/resnet50/line-scores-by-writer.png",
+      "present": true
+    },
+    {
+      "artifact": "01-models/resnet50/common-line-errors.png",
+      "present": true
+    },
+    {
+      "artifact": "01-models/resnet50/line-confidence-and-pages.png",
+      "present": true
+    },
+    {
+      "artifact": "01-models/swin_tiny/training-curves.png",
+      "present": true
+    },
+    {
+      "artifact": "01-models/swin_tiny/test-confusion-matrix.png",
+      "present": true
+    },
+    {
+      "artifact": "01-models/swin_tiny/test-recall.png",
+      "present": true
+    },
+    {
+      "artifact": "01-models/swin_tiny/line-scores-by-writer.png",
+      "present": true
+    },
+    {
+      "artifact": "01-models/swin_tiny/common-line-errors.png",
+      "present": true
+    },
+    {
+      "artifact": "01-models/swin_tiny/line-confidence-and-pages.png",
+      "present": true
+    },
+    {
+      "artifact": "01-models/churro/training-curves.png",
+      "present": true
+    },
+    {
+      "artifact": "01-models/churro/test-confusion-matrix.png",
+      "present": true
+    },
+    {
+      "artifact": "01-models/churro/test-recall.png",
+      "present": true
+    },
+    {
+      "artifact": "01-models/churro/line-scores-by-writer.png",
+      "present": true
+    },
+    {
+      "artifact": "01-models/churro/common-line-errors.png",
+      "present": true
+    },
+    {
+      "artifact": "01-models/churro/line-confidence-and-pages.png",
+      "present": true
+    }
+  ],
+  "protocol_notes": [
+    "All MarVen test pages are unseen.",
+    "CHURRO compares all 32 frozen blocks using separate classifiers."
+  ]
+}

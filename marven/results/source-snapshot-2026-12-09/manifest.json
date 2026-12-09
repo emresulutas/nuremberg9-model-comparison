@@ -1,0 +1,96 @@
+{
+  "snapshot_date": "2026-12-09",
+  "source": "/home/esulutas/churro-nuremberg-comparison/cache/marven-paper",
+  "files": [
+    {
+      "path": "timing/data-report.json",
+      "bytes": 613,
+      "sha256": "eb354a424d8ae6af38dc3b57e6fdb365a6ecf057efb0ef09a903f07fd078f642"
+    },
+    {
+      "path": "timing/extract.json",
+      "bytes": 548,
+      "sha256": "d0c68942b18d0d6efa3ee0f122e4b0da457db29d87031271e994a45621d5eb05"
+    },
+    {
+      "path": "timing/probe.json",
+      "bytes": 535,
+      "sha256": "00510813615298ac4bfb195c4ab9ccab5d19d162a88b2ab4aaee9817af545226"
+    },
+    {
+      "path": "timing/depth-report.json",
+      "bytes": 615,
+      "sha256": "b5a334e2810884b23d56c86f726cadbea0fe96a85b53d50ef3432b92474a5138"
+    },
+    {
+      "path": "timing/resnet18.json",
+      "bytes": 665,
+      "sha256": "232d4dad3932a5da5bef6c7c6ecacd28d6e627d251bb3174d89b09140d435963"
+    },
+    {
+      "path": "timing/resnet50.json",
+      "bytes": 666,
+      "sha256": "d788c121d149b38bb8101d84a5111f9f74d3f17d9740e65b5f388e490a0e6c50"
+    },
+    {
+      "path": "timing/swin_tiny.json",
+      "bytes": 669,
+      "sha256": "63f413582b2756acc48b6695cef9ea21bbc1073ec315ed8772c3597da12323a9"
+    },
+    {
+      "path": "timing/explanations.json",
+      "bytes": 640,
+      "sha256": "0e5b7d03906a9b21968fdc99e6f8d8d97d88ec5293162964723cce0c0cb2f413"
+    },
+    {
+      "path": "timing/report.json",
+      "bytes": 609,
+      "sha256": "734ae537c761ec51bfe55122e68d34d6d9422050bf19e56a407562d489d7dc7d"
+    },
+    {
+      "path": "timing/timing.json",
+      "bytes": 525,
+      "sha256": "8d496c9123cf508a0ed814df3194165066e795b3f38bebf1e8e936c9db0000ad"
+    },
+    {
+      "path": "timing/verify.json",
+      "bytes": 596,
+      "sha256": "feb972284f20015d63bb76eb5148462667d605bb00bb1130df15b097ad8ed4d5"
+    },
+    {
+      "path": "logs/prepare.log",
+      "bytes": 172,
+      "sha256": "8ffd754c61333faa7070dc2603bf12d308d3ca0b1b9635b9c7e9b0ff07a37b6e"
+    },
+    {
+      "path": "logs/extract.log",
+      "bytes": 1401,
+      "sha256": "59fead9bfeaa9d611597eb822a1245a1c212a4c36e5c25093fa4487791506074"
+    },
+    {
+      "path": "logs/probe.log",
+      "bytes": 4719,
+      "sha256": "b8c6f77fceb1ec2e27aec838a7578fa3a210f54ece96651908fdbfb35a86dcd8"
+    },
+    {
+      "path": "logs/resnet18.log",
+      "bytes": 1354,
+      "sha256": "c8c541cb6e467c302185b90a57dd65e8dae4c2f40fef1e9241f1eee986e1bb04"
+    },
+    {
+      "path": "logs/resnet50.log",
+      "bytes": 1073,
+      "sha256": "38d7c0e869530b355de4fbdd08024d0232ddae2290743959623f355d5a4ad101"
+    },
+    {
+      "path": "logs/swin_tiny.log",
+      "bytes": 1045,
+      "sha256": "2aa3c435284b7d36a420b185e7094837609b3c61228cc07a89dbd4e93f06eb15"
+    },
+    {
+      "path": "logs/swin-audit.log",
+      "bytes": 119,
+      "sha256": "f604275b2f5fd9ec87dc9e8f301b2ca6a014f33560cf5e67759db734a40b7dbe"
+    }
+  ]
+}

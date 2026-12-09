@@ -1,0 +1,177 @@
+[
+ {
+  "title": "true S1 -> predicted S1 (p=1.00) vs S2  [correct in plain] Band2/Rst Nbg-Briefb\u00fccher-Nr 2_0063_right line line_1576743801252_3013",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "true S1 -> predicted S1 (p=1.00) vs S6  [correct in plain] Band2/Rst Nbg-Briefb\u00fccher-Nr 2_0094_left line r1l4",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "true S1 -> predicted S1 (p=1.00) vs S8  [correct in plain] Band5/Rst Nbg-Briefb\u00fccher-Nr 5_0220_left line r1l17",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "true S1 -> predicted S9 (p=1.00) vs S1  [mistake in plain] Band3/Rst Nbg-Briefb\u00fccher-Nr 3_0241_right line r1l10",
+  "scribe": 0,
+  "kind": "mistake"
+ },
+ {
+  "title": "true S1 -> predicted S8 (p=1.00) vs S1  [mistake in plain] Band3/Rst Nbg-Briefb\u00fccher-Nr 3_0207_right line r1l1",
+  "scribe": 0,
+  "kind": "mistake"
+ },
+ {
+  "title": "true S2 -> predicted S2 (p=1.00) vs S1  [correct in plain] Band3/Rst Nbg-Briefb\u00fccher-Nr 3_0136_right line r1l25",
+  "scribe": 1,
+  "kind": "correct"
+ },
+ {
+  "title": "true S2 -> predicted S2 (p=1.00) vs S6  [correct in plain] Band3/Rst Nbg-Briefb\u00fccher-Nr 3_0136_right line r1l28",
+  "scribe": 1,
+  "kind": "correct"
+ },
+ {
+  "title": "true S2 -> predicted S2 (p=1.00) vs S6  [correct in plain] Band2/Rst Nbg-Briefb\u00fccher-Nr 2_0054_left line r2l7",
+  "scribe": 1,
+  "kind": "correct"
+ },
+ {
+  "title": "true S2 -> predicted S1 (p=0.98) vs S2  [mistake in plain] Band2/Rst Nbg-Briefb\u00fccher-Nr 2_0065_right line line_1576744098493_3242",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "true S2 -> predicted S7 (p=0.98) vs S2  [mistake in plain] Band3/Rst Nbg-Briefb\u00fccher-Nr 3_0085_right line r1l18",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "true S6 -> predicted S6 (p=1.00) vs S2  [correct in plain] Band2/Rst Nbg-Briefb\u00fccher-Nr 2_0056_right line r1l7",
+  "scribe": 2,
+  "kind": "correct"
+ },
+ {
+  "title": "true S6 -> predicted S6 (p=1.00) vs S2  [correct in plain] Band3/Rst Nbg-Briefb\u00fccher-Nr 3_0122_right line r1l8",
+  "scribe": 2,
+  "kind": "correct"
+ },
+ {
+  "title": "true S6 -> predicted S6 (p=1.00) vs S10  [correct in plain] Band3/Rst Nbg-Briefb\u00fccher-Nr 3_0032_right line r3l15",
+  "scribe": 2,
+  "kind": "correct"
+ },
+ {
+  "title": "true S6 -> predicted S7 (p=1.00) vs S6  [mistake in plain] Band3/Rst Nbg-Briefb\u00fccher-Nr 3_0073_right line r1l1",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "true S6 -> predicted S7 (p=1.00) vs S6  [mistake in plain] Band3/Rst Nbg-Briefb\u00fccher-Nr 3_0030_right line r2l18",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "true S7 -> predicted S7 (p=1.00) vs S8  [correct in plain] Band3/Rst Nbg-Briefb\u00fccher-Nr 3_0232_left line r1l5",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "true S7 -> predicted S7 (p=1.00) vs S1  [correct in plain] Band2/Rst Nbg-Briefb\u00fccher-Nr 2_0079_right line r2l7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "true S7 -> predicted S7 (p=1.00) vs S1  [correct in plain] Band2/Rst Nbg-Briefb\u00fccher-Nr 2_0089_left line line_1576745831640_5440",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "true S7 -> predicted S8 (p=1.00) vs S7  [mistake in plain] Band3/Rst Nbg-Briefb\u00fccher-Nr 3_0169_right line line_1576487588512_4914",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "true S7 -> predicted S1 (p=0.40) vs S7  [mistake in plain] Band2/Rst Nbg-Briefb\u00fccher-Nr 2_0117_right line r1l1",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "true S8 -> predicted S8 (p=1.00) vs S1  [correct in plain] Band3/Rst Nbg-Briefb\u00fccher-Nr 3_0190_right line r1l14",
+  "scribe": 4,
+  "kind": "correct"
+ },
+ {
+  "title": "true S8 -> predicted S8 (p=1.00) vs S7  [correct in plain] Band3/Rst Nbg-Briefb\u00fccher-Nr 3_0201_right line r1l17",
+  "scribe": 4,
+  "kind": "correct"
+ },
+ {
+  "title": "true S8 -> predicted S8 (p=1.00) vs S2  [correct in plain] Band3/Rst Nbg-Briefb\u00fccher-Nr 3_0190_right line r1l9",
+  "scribe": 4,
+  "kind": "correct"
+ },
+ {
+  "title": "true S8 -> predicted S1 (p=1.00) vs S8  [mistake in plain] Band4/Rst Nbg-Briefb\u00fccher-Nr 4_0097_left line line_1576738682490_149",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "true S8 -> predicted S1 (p=0.99) vs S8  [mistake in plain] Band4/Rst Nbg-Briefb\u00fccher-Nr 4_0003_right line r2l13",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "true S9 -> predicted S9 (p=1.00) vs S10  [correct in plain] Band4/Rst Nbg-Briefb\u00fccher-Nr 4_0097_left line line_1576738742150_213",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "true S9 -> predicted S9 (p=1.00) vs S6  [correct in plain] Band5/Rst Nbg-Briefb\u00fccher-Nr 5_0277_left line r1l7",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "true S9 -> predicted S9 (p=1.00) vs S8  [correct in plain] Band5/Rst Nbg-Briefb\u00fccher-Nr 5_0308_right line line_1619008325358_332",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "true S9 -> predicted S1 (p=0.74) vs S9  [mistake in plain] Band5/Rst Nbg-Briefb\u00fccher-Nr 5_0237_right line r1l2",
+  "scribe": 5,
+  "kind": "mistake"
+ },
+ {
+  "title": "true S9 -> predicted S1 (p=0.85) vs S9  [mistake in plain] Band5/Rst Nbg-Briefb\u00fccher-Nr 5_0031_right line line_1577011295286_2330",
+  "scribe": 5,
+  "kind": "mistake"
+ },
+ {
+  "title": "true S10 -> predicted S10 (p=1.00) vs S6  [correct in plain] Band5/Rst Nbg-Briefb\u00fccher-Nr 5_0300_left line r1l9",
+  "scribe": 6,
+  "kind": "correct"
+ },
+ {
+  "title": "true S10 -> predicted S10 (p=1.00) vs S2  [correct in plain] Band5/Rst Nbg-Briefb\u00fccher-Nr 5_0300_left line r1l8",
+  "scribe": 6,
+  "kind": "correct"
+ },
+ {
+  "title": "true S10 -> predicted S10 (p=1.00) vs S6  [correct in plain] Band5/Rst Nbg-Briefb\u00fccher-Nr 5_0300_left line r1l5",
+  "scribe": 6,
+  "kind": "correct"
+ },
+ {
+  "title": "true S10 -> predicted S9 (p=0.81) vs S10  [mistake in plain] Band5/Rst Nbg-Briefb\u00fccher-Nr 5_0265_right line r1l11",
+  "scribe": 6,
+  "kind": "mistake"
+ },
+ {
+  "title": "true S10 -> predicted S9 (p=0.59) vs S10  [mistake in plain] Band5/Rst Nbg-Briefb\u00fccher-Nr 5_0265_right line r1l2",
+  "scribe": 6,
+  "kind": "mistake"
+ }
+]

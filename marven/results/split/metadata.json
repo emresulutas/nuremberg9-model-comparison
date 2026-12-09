@@ -1,0 +1,62 @@
+{
+  "scribes": [
+    1,
+    2
+  ],
+  "writer_names": [
+    "Writer A",
+    "Writer B"
+  ],
+  "line_counts": {
+    "train": 2353,
+    "val": 536,
+    "test": 561
+  },
+  "page_counts": {
+    "train": 55,
+    "val": 12,
+    "test": 13
+  },
+  "source_line_counts": {
+    "Writer A": 1056,
+    "Writer B": 2394
+  },
+  "source_page_count": 80,
+  "mixed_writer_pages": [
+    "Ms_Cl_IV_035_025"
+  ],
+  "split_json": "split.json",
+  "split_sha256": "7fe55d066f26de7e84a7c08ac18c39fdce78e3e1b7dc99e9c8f367343957771b",
+  "source_snapshot_sha256": "862b447b1dfed3b20a873ad4c089e26b626bc9fa92cae543b3ef7115420a522a",
+  "text_source": "released Style0/Style1 same-stem TXT",
+  "txt_xml_text_differences": [
+    "Ms_Cl_IV_035_001_29",
+    "Ms_Cl_IV_035_007_20"
+  ],
+  "polygon_crop_count": 3449,
+  "publisher_crop_fallback": [
+    "Ms_Cl_IV_035_059_4"
+  ],
+  "provenance": {
+    "git_commit": "b98b75457dceb9d4b20d0bc7096704df314e5524",
+    "git_dirty": true,
+    "timestamp": "2026-12-01T22:32:32+00:00",
+    "config": {
+      "data_root": "/home/esulutas/churro-nuremberg-comparison/datasets/marven",
+      "seed": 42,
+      "fractions": {
+        "train": 0.7,
+        "val": 0.15,
+        "test": 0.15
+      },
+      "crop_padding": 4,
+      "crop_mask": "paper_color_median",
+      "crop_mode": "grayscale",
+      "split_strategy": "src.data.nuremberg_split.make_split",
+      "class_mapping": {
+        "Style0": 0,
+        "Style1": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "Both correct": 548,
+  "Only ResNet18 correct": 10,
+  "Only CHURRO correct": 3,
+  "Both incorrect": 0
+}

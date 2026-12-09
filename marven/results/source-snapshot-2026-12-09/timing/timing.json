@@ -1,0 +1,18 @@
+{
+  "stage": "timing",
+  "seed": 42,
+  "started_utc": "2026-12-02T14:35:28.048766+00:00",
+  "elapsed_seconds": 2.002212315797806,
+  "gpu_ids": [],
+  "command": [
+    "/HDD2/esulutas/envs/churro-comparison/bin/python",
+    "-B",
+    "/home/esulutas/churro-nuremberg-comparison/marven/timing.py",
+    "--run-dir",
+    "/home/esulutas/churro-nuremberg-comparison/cache/marven-paper",
+    "--out",
+    "/home/esulutas/churro-nuremberg-comparison/marven/report/training-time.png"
+  ],
+  "status": "completed",
+  "returncode": 0
+}

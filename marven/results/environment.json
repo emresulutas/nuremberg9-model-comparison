@@ -1,0 +1,35 @@
+{
+  "seed": 42,
+  "python": "3.11.17 (main, Oct  1 2026, 20:17:42) [GCC 14.3.0]",
+  "packages": {
+    "torch": "2.14.1",
+    "torchvision": "0.29.1",
+    "timm": "1.0.31",
+    "transformers": "5.20.2",
+    "safetensors": "0.8.0",
+    "huggingface_hub": "2.3.0",
+    "pillow": "13.0.0",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "albumentations": "2.0.8",
+    "opencv-python-headless": "5.0.0.93",
+    "defusedxml": "0.7.1"
+  },
+  "per_process_cpu_threads": 2,
+  "reference_files_sha256": {
+    "src/models/churro_encoder.py": "857bb12994b3522a815c1c27ade3b70802ff6c4150d5b70edc6d20d30beb46b2",
+    "src/models/churro_explain.py": "214ab4fbbc6407ea02369fdb4dd056c171e1964af11c4f26ae0f49d82ac9ad65",
+    "src/data/augment.py": "69e7ecf64b67119173517d88d9ef7f00dcb8e95e66e8d11754ba129719efb297",
+    "src/data/nuremberg_split.py": "61a06e29896ee9433d3ec7c8c58310b41c91979c4a1aa59f4a7e7a59126f53c9",
+    "src/data/nuremberg_lines.py": "95d8cb1aa95eef3aa965de1078ccbdd14045cc65b221986e77a86c8efaace924",
+    "src/data/nuremberg_words.py": "9566448b1a1ff8bb530e2044a45fda723c18274707c3f1b4ba0b8f3e0d1e8ece",
+    "nuremberg-9/experiments/01_balanced_probe/train_probe.py": "5ce12d9a6218c2a2fd00e832a96e62ec7543acd4d12f9f288123970ebb65d71a",
+    "nuremberg-7/experiments/01_churro_probe/train_probe.py": "0c8793740bd3fbc53c3f55ba3fd17e259aec38590a45f1b70eadcfff074737e0",
+    "nuremberg-9/experiments/05_model_comparison/train_baseline.py": "4528b1ae2f5594b1fe373ca99c2a58cd094b3545e18022b43fb5c8ed081f2e2a",
+    "nuremberg-9/experiments/05_model_comparison/whole_line.py": "d8cfadc19367b4c6c95ebade38586ea4106e1b83db198ccbd4cd3f6e6f039851",
+    "nuremberg-9/experiments/05_model_comparison/compare.py": "3897c3f07c6544b4cb205a659f4a50e8416ab4f79973c6ddca20e10bb2afdd3e"
+  }
+}

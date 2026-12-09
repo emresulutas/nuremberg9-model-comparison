@@ -1,0 +1,217 @@
+{
+  "model": "resnet18",
+  "scribes": [
+    1,
+    2
+  ],
+  "best_epoch": 11,
+  "input_view": "whole_line",
+  "train_lines_per_scribe": [
+    701,
+    1652
+  ],
+  "weights": [
+    1.1406924724578857,
+    0.9083516001701355
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.235386684302619,
+      "val_macro_f1": 0.9508482347546997,
+      "lr": 0.0003
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.02317152173276967,
+      "val_macro_f1": 0.9769657807451742,
+      "lr": 0.0003
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.01770437478107237,
+      "val_macro_f1": 0.9855731704034667,
+      "lr": 0.0003
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.005869241658545939,
+      "val_macro_f1": 0.9855362422756517,
+      "lr": 0.0003
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.011333316425237562,
+      "val_macro_f1": 0.9876183876183877,
+      "lr": 0.0003
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.0016145989887774168,
+      "val_macro_f1": 0.9876183876183877,
+      "lr": 0.0003
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.0010980951801240065,
+      "val_macro_f1": 0.9896687444826084,
+      "lr": 0.0003
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.0008329278704363186,
+      "val_macro_f1": 0.9917243083003953,
+      "lr": 0.0003
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.0007870587398790067,
+      "val_macro_f1": 0.9937851469650414,
+      "lr": 0.0003
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.0006214502867971437,
+      "val_macro_f1": 0.9895868545695446,
+      "lr": 0.0003
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.000603588905123716,
+      "val_macro_f1": 0.9958513289679407,
+      "lr": 0.0003
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.0004457330075518101,
+      "val_macro_f1": 0.9958513289679407,
+      "lr": 0.0003
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.0004014487069969323,
+      "val_macro_f1": 0.9958513289679407,
+      "lr": 0.0003
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.00033623871780992114,
+      "val_macro_f1": 0.9958513289679407,
+      "lr": 0.0003
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.0003200771197632329,
+      "val_macro_f1": 0.9958513289679407,
+      "lr": 0.0003
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.0003064458693436648,
+      "val_macro_f1": 0.9895868545695446,
+      "lr": 0.00015
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.0002835262242247083,
+      "val_macro_f1": 0.9916806357484325,
+      "lr": 0.00015
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.0002746285907876679,
+      "val_macro_f1": 0.9916806357484325,
+      "lr": 0.00015
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.0002518239246243575,
+      "val_macro_f1": 0.9937687702234019,
+      "lr": 0.00015
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.00022296727184939274,
+      "val_macro_f1": 0.9937687702234019,
+      "lr": 7.5e-05
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.0005712190487006853,
+      "val_macro_f1": 0.9937687702234019,
+      "lr": 7.5e-05
+    }
+  ],
+  "val": {
+    "lines": 536,
+    "accuracy": 0.996268656716418,
+    "balanced_accuracy": 0.9958513289679407,
+    "macro_f1": 0.9958513289679407,
+    "support_per_scribe": [
+      183,
+      353
+    ],
+    "recall_per_scribe": [
+      0.994535519125683,
+      0.9971671388101983
+    ],
+    "confusion_matrix": [
+      [
+        182,
+        1
+      ],
+      [
+        1,
+        352
+      ]
+    ]
+  },
+  "test": {
+    "lines": 561,
+    "accuracy": 0.9946524064171123,
+    "balanced_accuracy": 0.9961439588688946,
+    "macro_f1": 0.9937417495584271,
+    "support_per_scribe": [
+      172,
+      389
+    ],
+    "recall_per_scribe": [
+      1.0,
+      0.9922879177377892
+    ],
+    "confusion_matrix": [
+      [
+        172,
+        0
+      ],
+      [
+        3,
+        386
+      ]
+    ]
+  },
+  "run": {
+    "git_commit": "b98b75457dceb9d4b20d0bc7096704df314e5524",
+    "git_dirty": true,
+    "timestamp": "2026-12-02T11:08:13+00:00",
+    "config": {
+      "model": "resnet18",
+      "cache_dir": "/home/esulutas/churro-nuremberg-comparison/cache/marven-lines",
+      "input_view": "whole_line",
+      "out": "/home/esulutas/churro-nuremberg-comparison/cache/marven-paper/seed-42/resnet18",
+      "batch_size": 32,
+      "max_batch_pixels": 1003520,
+      "workers": 4,
+      "epochs": 200,
+      "patience": 10,
+      "lr_patience": 3,
+      "oversample": "sqrt",
+      "beta": 0.999,
+      "lr": 0.0003,
+      "weight_decay": 0.0001,
+      "seed": 42,
+      "device": "cuda",
+      "no_pretrained": false
+    }
+  }
+}

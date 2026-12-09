@@ -1,0 +1,131 @@
+
+2026-12-02T10:54:23.167528+00:00 probe · CPU
+train lines per class:  [701, 1652]
+expected draws / epoch: [928, 1425]
+class weights:          [1.14, 0.91]
+blk1: validation macro-F1 0.959036
+train lines per class:  [701, 1652]
+expected draws / epoch: [928, 1425]
+class weights:          [1.14, 0.91]
+blk2: validation macro-F1 0.955262
+train lines per class:  [701, 1652]
+expected draws / epoch: [928, 1425]
+class weights:          [1.14, 0.91]
+blk3: validation macro-F1 0.953062
+train lines per class:  [701, 1652]
+expected draws / epoch: [928, 1425]
+class weights:          [1.14, 0.91]
+blk4: validation macro-F1 0.963310
+train lines per class:  [701, 1652]
+expected draws / epoch: [928, 1425]
+class weights:          [1.14, 0.91]
+blk5: validation macro-F1 0.963133
+train lines per class:  [701, 1652]
+expected draws / epoch: [928, 1425]
+class weights:          [1.14, 0.91]
+blk6: validation macro-F1 0.963222
+train lines per class:  [701, 1652]
+expected draws / epoch: [928, 1425]
+class weights:          [1.14, 0.91]
+blk7: validation macro-F1 0.969315
+train lines per class:  [701, 1652]
+expected draws / epoch: [928, 1425]
+class weights:          [1.14, 0.91]
+blk8: validation macro-F1 0.963310
+train lines per class:  [701, 1652]
+expected draws / epoch: [928, 1425]
+class weights:          [1.14, 0.91]
+blk9: validation macro-F1 0.971326
+train lines per class:  [701, 1652]
+expected draws / epoch: [928, 1425]
+class weights:          [1.14, 0.91]
+blk10: validation macro-F1 0.971326
+train lines per class:  [701, 1652]
+expected draws / epoch: [928, 1425]
+class weights:          [1.14, 0.91]
+blk11: validation macro-F1 0.977386
+train lines per class:  [701, 1652]
+expected draws / epoch: [928, 1425]
+class weights:          [1.14, 0.91]
+blk12: validation macro-F1 0.979416
+train lines per class:  [701, 1652]
+expected draws / epoch: [928, 1425]
+class weights:          [1.14, 0.91]
+blk13: validation macro-F1 0.973341
+train lines per class:  [701, 1652]
+expected draws / epoch: [928, 1425]
+class weights:          [1.14, 0.91]
+blk14: validation macro-F1 0.979416
+train lines per class:  [701, 1652]
+expected draws / epoch: [928, 1425]
+class weights:          [1.14, 0.91]
+blk15: validation macro-F1 0.979416
+train lines per class:  [701, 1652]
+expected draws / epoch: [928, 1425]
+class weights:          [1.14, 0.91]
+blk16: validation macro-F1 0.973406
+train lines per class:  [701, 1652]
+expected draws / epoch: [928, 1425]
+class weights:          [1.14, 0.91]
+blk17: validation macro-F1 0.979416
+train lines per class:  [701, 1652]
+expected draws / epoch: [928, 1425]
+class weights:          [1.14, 0.91]
+blk18: validation macro-F1 0.981404
+train lines per class:  [701, 1652]
+expected draws / epoch: [928, 1425]
+class weights:          [1.14, 0.91]
+blk19: validation macro-F1 0.979468
+train lines per class:  [701, 1652]
+expected draws / epoch: [928, 1425]
+class weights:          [1.14, 0.91]
+blk20: validation macro-F1 0.979416
+train lines per class:  [701, 1652]
+expected draws / epoch: [928, 1425]
+class weights:          [1.14, 0.91]
+blk21: validation macro-F1 0.977442
+train lines per class:  [701, 1652]
+expected draws / epoch: [928, 1425]
+class weights:          [1.14, 0.91]
+blk22: validation macro-F1 0.979468
+train lines per class:  [701, 1652]
+expected draws / epoch: [928, 1425]
+class weights:          [1.14, 0.91]
+blk23: validation macro-F1 0.979416
+train lines per class:  [701, 1652]
+expected draws / epoch: [928, 1425]
+class weights:          [1.14, 0.91]
+blk24: validation macro-F1 0.993785
+train lines per class:  [701, 1652]
+expected draws / epoch: [928, 1425]
+class weights:          [1.14, 0.91]
+blk25: validation macro-F1 0.987618
+train lines per class:  [701, 1652]
+expected draws / epoch: [928, 1425]
+class weights:          [1.14, 0.91]
+blk26: validation macro-F1 0.981498
+train lines per class:  [701, 1652]
+expected draws / epoch: [928, 1425]
+class weights:          [1.14, 0.91]
+blk27: validation macro-F1 0.985573
+train lines per class:  [701, 1652]
+expected draws / epoch: [928, 1425]
+class weights:          [1.14, 0.91]
+blk28: validation macro-F1 0.987618
+train lines per class:  [701, 1652]
+expected draws / epoch: [928, 1425]
+class weights:          [1.14, 0.91]
+blk29: validation macro-F1 0.987650
+train lines per class:  [701, 1652]
+expected draws / epoch: [928, 1425]
+class weights:          [1.14, 0.91]
+blk30: validation macro-F1 0.983574
+train lines per class:  [701, 1652]
+expected draws / epoch: [928, 1425]
+class weights:          [1.14, 0.91]
+blk31: validation macro-F1 0.983533
+train lines per class:  [701, 1652]
+expected draws / epoch: [928, 1425]
+class weights:          [1.14, 0.91]
+blk32: validation macro-F1 0.971395
+Selected block 24 on validation macro-F1

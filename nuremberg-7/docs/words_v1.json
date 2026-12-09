@@ -1,0 +1,216 @@
+{
+ "version": "v1",
+ "split": "test",
+ "words": [
+  "vnd",
+  "vns",
+  "daʒ",
+  "der",
+  "wir"
+ ],
+ "scribes": [
+  1,
+  2,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "note": "5 words that occur for all 7 scribes in the test split (min count 7). Boxes come from words_find.py (valleys + letter counts), not from labels; examples used for explainability are filtered by the rule below.",
+ "example_rule": {
+  "max_quality": 0.25,
+  "width_vs_median": [
+   0.7,
+   1.4
+  ],
+  "median_per": "word and scribe"
+ },
+ "counts": {
+  "vnd": {
+   "1": {
+    "all": 749,
+    "after_filter": 439,
+    "median_width_px": 145
+   },
+   "2": {
+    "all": 135,
+    "after_filter": 80,
+    "median_width_px": 134
+   },
+   "6": {
+    "all": 102,
+    "after_filter": 70,
+    "median_width_px": 128.5
+   },
+   "7": {
+    "all": 575,
+    "after_filter": 400,
+    "median_width_px": 144
+   },
+   "8": {
+    "all": 164,
+    "after_filter": 110,
+    "median_width_px": 141.0
+   },
+   "9": {
+    "all": 1053,
+    "after_filter": 712,
+    "median_width_px": 134
+   },
+   "10": {
+    "all": 11,
+    "after_filter": 8,
+    "median_width_px": 118
+   }
+  },
+  "vns": {
+   "1": {
+    "all": 368,
+    "after_filter": 248,
+    "median_width_px": 148.0
+   },
+   "2": {
+    "all": 44,
+    "after_filter": 21,
+    "median_width_px": 130.0
+   },
+   "6": {
+    "all": 33,
+    "after_filter": 21,
+    "median_width_px": 120
+   },
+   "7": {
+    "all": 280,
+    "after_filter": 186,
+    "median_width_px": 140.0
+   },
+   "8": {
+    "all": 44,
+    "after_filter": 23,
+    "median_width_px": 142.0
+   },
+   "9": {
+    "all": 770,
+    "after_filter": 596,
+    "median_width_px": 134.0
+   },
+   "10": {
+    "all": 11,
+    "after_filter": 9,
+    "median_width_px": 134
+   }
+  },
+  "daʒ": {
+   "1": {
+    "all": 284,
+    "after_filter": 158,
+    "median_width_px": 137.0
+   },
+   "2": {
+    "all": 63,
+    "after_filter": 35,
+    "median_width_px": 113
+   },
+   "6": {
+    "all": 36,
+    "after_filter": 27,
+    "median_width_px": 104.0
+   },
+   "7": {
+    "all": 230,
+    "after_filter": 154,
+    "median_width_px": 127.0
+   },
+   "8": {
+    "all": 55,
+    "after_filter": 40,
+    "median_width_px": 132
+   },
+   "9": {
+    "all": 406,
+    "after_filter": 294,
+    "median_width_px": 117.0
+   },
+   "10": {
+    "all": 8,
+    "after_filter": 5,
+    "median_width_px": 116.5
+   }
+  },
+  "der": {
+   "1": {
+    "all": 207,
+    "after_filter": 150,
+    "median_width_px": 122
+   },
+   "2": {
+    "all": 40,
+    "after_filter": 24,
+    "median_width_px": 100.5
+   },
+   "6": {
+    "all": 12,
+    "after_filter": 10,
+    "median_width_px": 101.0
+   },
+   "7": {
+    "all": 71,
+    "after_filter": 53,
+    "median_width_px": 115
+   },
+   "8": {
+    "all": 27,
+    "after_filter": 22,
+    "median_width_px": 111
+   },
+   "9": {
+    "all": 273,
+    "after_filter": 193,
+    "median_width_px": 115
+   },
+   "10": {
+    "all": 8,
+    "after_filter": 3,
+    "median_width_px": 120.5
+   }
+  },
+  "wir": {
+   "1": {
+    "all": 263,
+    "after_filter": 169,
+    "median_width_px": 144
+   },
+   "2": {
+    "all": 45,
+    "after_filter": 29,
+    "median_width_px": 119
+   },
+   "6": {
+    "all": 27,
+    "after_filter": 21,
+    "median_width_px": 133
+   },
+   "7": {
+    "all": 320,
+    "after_filter": 236,
+    "median_width_px": 140.0
+   },
+   "8": {
+    "all": 53,
+    "after_filter": 40,
+    "median_width_px": 136
+   },
+   "9": {
+    "all": 704,
+    "after_filter": 576,
+    "median_width_px": 126.0
+   },
+   "10": {
+    "all": 7,
+    "after_filter": 5,
+    "median_width_px": 122
+   }
+  }
+ }
+}

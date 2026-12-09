@@ -1,0 +1,17 @@
+
+2026-12-02T11:30:23.103786+00:00 swin_tiny · GPU 2
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Epoch 1: train loss 0.0847, validation macro-F1 0.9142
+Epoch 2: train loss 0.0125, validation macro-F1 0.9835
+Epoch 3: train loss 0.0028, validation macro-F1 0.9875
+Epoch 4: train loss 0.0001, validation macro-F1 0.9875
+Epoch 5: train loss 0.0000, validation macro-F1 0.9854
+Epoch 6: train loss 0.0000, validation macro-F1 0.9853
+Epoch 7: train loss 0.0000, validation macro-F1 0.9853
+Epoch 8: train loss 0.0000, validation macro-F1 0.9853
+Epoch 9: train loss 0.0001, validation macro-F1 0.9853
+Epoch 10: train loss 0.0001, validation macro-F1 0.9833
+Epoch 11: train loss 0.0000, validation macro-F1 0.9833
+Epoch 12: train loss 0.0000, validation macro-F1 0.9875
+Epoch 13: train loss 0.0000, validation macro-F1 0.9833
+Best validation macro-F1 0.9875 at epoch 3. Results in /home/esulutas/churro-nuremberg-comparison/cache/marven-paper/seed-42/swin_tiny

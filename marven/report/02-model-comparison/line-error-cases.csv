@@ -1,0 +1,18 @@
+page_id,line_id,true_writer,churro,resnet18,resnet50,swin_tiny,wrong_models
+Ms_Cl_IV_035_026,Ms_Cl_IV_035_026_2,Writer B,Writer B,Writer A,Writer B,Writer B,ResNet18
+Ms_Cl_IV_035_029,Ms_Cl_IV_035_029_0,Writer B,Writer A,Writer B,Writer B,Writer B,CHURRO-3B
+Ms_Cl_IV_035_029,Ms_Cl_IV_035_029_9,Writer B,Writer B,Writer B,Writer A,Writer B,ResNet50
+Ms_Cl_IV_035_029,Ms_Cl_IV_035_029_20,Writer B,Writer A,Writer B,Writer B,Writer B,CHURRO-3B
+Ms_Cl_IV_035_029,Ms_Cl_IV_035_029_21,Writer B,Writer A,Writer B,Writer B,Writer B,CHURRO-3B
+Ms_Cl_IV_035_029,Ms_Cl_IV_035_029_24,Writer B,Writer A,Writer B,Writer B,Writer B,CHURRO-3B
+Ms_Cl_IV_035_029,Ms_Cl_IV_035_029_25,Writer B,Writer A,Writer B,Writer B,Writer B,CHURRO-3B
+Ms_Cl_IV_035_029,Ms_Cl_IV_035_029_26,Writer B,Writer A,Writer B,Writer B,Writer B,CHURRO-3B
+Ms_Cl_IV_035_029,Ms_Cl_IV_035_029_28,Writer B,Writer A,Writer B,Writer B,Writer B,CHURRO-3B
+Ms_Cl_IV_035_033,Ms_Cl_IV_035_033_46,Writer B,Writer B,Writer A,Writer A,Writer B,ResNet18 + ResNet50
+Ms_Cl_IV_035_049,Ms_Cl_IV_035_049_12,Writer B,Writer B,Writer A,Writer B,Writer B,ResNet18
+Ms_Cl_IV_035_057,Ms_Cl_IV_035_057_3,Writer B,Writer B,Writer B,Writer A,Writer B,ResNet50
+Ms_Cl_IV_035_057,Ms_Cl_IV_035_057_37,Writer B,Writer B,Writer B,Writer A,Writer B,ResNet50
+Ms_Cl_IV_035_068,Ms_Cl_IV_035_068_3,Writer B,Writer A,Writer B,Writer B,Writer B,CHURRO-3B
+Ms_Cl_IV_035_068,Ms_Cl_IV_035_068_20,Writer B,Writer A,Writer B,Writer B,Writer B,CHURRO-3B
+Ms_Cl_IV_035_079,Ms_Cl_IV_035_079_22,Writer B,Writer A,Writer B,Writer B,Writer B,CHURRO-3B
+Ms_Cl_IV_035_079,Ms_Cl_IV_035_079_45,Writer B,Writer B,Writer B,Writer A,Writer B,ResNet50

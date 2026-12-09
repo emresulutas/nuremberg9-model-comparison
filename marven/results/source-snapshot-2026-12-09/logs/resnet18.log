@@ -1,0 +1,24 @@
+
+2026-12-02T10:54:23.168575+00:00 resnet18 · GPU 2
+Epoch 1: train loss 0.2354, validation macro-F1 0.9508
+Epoch 2: train loss 0.0232, validation macro-F1 0.9770
+Epoch 3: train loss 0.0177, validation macro-F1 0.9856
+Epoch 4: train loss 0.0059, validation macro-F1 0.9855
+Epoch 5: train loss 0.0113, validation macro-F1 0.9876
+Epoch 6: train loss 0.0016, validation macro-F1 0.9876
+Epoch 7: train loss 0.0011, validation macro-F1 0.9897
+Epoch 8: train loss 0.0008, validation macro-F1 0.9917
+Epoch 9: train loss 0.0008, validation macro-F1 0.9938
+Epoch 10: train loss 0.0006, validation macro-F1 0.9896
+Epoch 11: train loss 0.0006, validation macro-F1 0.9959
+Epoch 12: train loss 0.0004, validation macro-F1 0.9959
+Epoch 13: train loss 0.0004, validation macro-F1 0.9959
+Epoch 14: train loss 0.0003, validation macro-F1 0.9959
+Epoch 15: train loss 0.0003, validation macro-F1 0.9959
+Epoch 16: train loss 0.0003, validation macro-F1 0.9896
+Epoch 17: train loss 0.0003, validation macro-F1 0.9917
+Epoch 18: train loss 0.0003, validation macro-F1 0.9917
+Epoch 19: train loss 0.0003, validation macro-F1 0.9938
+Epoch 20: train loss 0.0002, validation macro-F1 0.9938
+Epoch 21: train loss 0.0006, validation macro-F1 0.9938
+Best validation macro-F1 0.9959 at epoch 11. Results in /home/esulutas/churro-nuremberg-comparison/cache/marven-paper/seed-42/resnet18

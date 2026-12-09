@@ -1,0 +1,278 @@
+{
+  "inputs": {
+    "fits": {
+      "churro": [
+        "969187fc91be8782adb3cf68c0e69a5c6a057e17592536c4216023477bd9e8dc",
+        "e86636c0d08ab26c7d86df234bad6a9c87bb5134bdad4bbd90084a16be2071e7"
+      ],
+      "resnet18": [
+        "211efe163ff002c88cacdaf7921dd116a9527d49978bd622063b23110629b99b",
+        "eb61ba6c1a0f63ff59ac0767352dab198dfc57766c5e6e2aaacc0fa783019ece"
+      ],
+      "resnet50": [
+        "d7da8ae3573dd2285f385397e8354395eb45831b7e16c3ad237cb70528d1af2c",
+        "1a0daf0021b565b8dbf5068f4dc7a9ac8d2d4d2528fe370045fb0352a8f96f91"
+      ],
+      "swin_tiny": [
+        "83027619124e4b6c020139c4cdce556d3269f6d07aebf448f43dc778a13f0d67",
+        "de178d1f81f0daab0ac267b524a960888c6b8d9db74281bcb67d28ed5fe78a98"
+      ]
+    },
+    "images": [
+      "4c774cd4a40d01a7ceaf42a97846f9037560025363fc90694151916bbc1dc915",
+      "2582e2d6e638d50f50fe7f826029180cf99ea3ce1ad843a99474f64b159eba60",
+      "602c0dade008acf41192d27b2ab82845347b21eaf123b2d0d76cbbcb9a776511",
+      "f63822e0534408aa2892f3962a07bf5bc22774c970bb52dfe674774f57863643",
+      "78ad9377a603530f88b91b3aab23eab7e0cbd152e079592a394d80863461e64d",
+      "9dfe8f3e7dbc2e692677a430752d79158a81e5a81b07d60209d418d0f4b6db93"
+    ],
+    "selection": [
+      {
+        "page_id": "Ms_Cl_IV_035_011",
+        "line_id": "Ms_Cl_IV_035_011_15",
+        "label": 0,
+        "writer": 1
+      },
+      {
+        "page_id": "Ms_Cl_IV_035_011",
+        "line_id": "Ms_Cl_IV_035_011_38",
+        "label": 0,
+        "writer": 1
+      },
+      {
+        "page_id": "Ms_Cl_IV_035_021",
+        "line_id": "Ms_Cl_IV_035_021_41",
+        "label": 0,
+        "writer": 1
+      },
+      {
+        "page_id": "Ms_Cl_IV_035_033",
+        "line_id": "Ms_Cl_IV_035_033_6",
+        "label": 1,
+        "writer": 2
+      },
+      {
+        "page_id": "Ms_Cl_IV_035_049",
+        "line_id": "Ms_Cl_IV_035_049_20",
+        "label": 1,
+        "writer": 2
+      },
+      {
+        "page_id": "Ms_Cl_IV_035_079",
+        "line_id": "Ms_Cl_IV_035_079_42",
+        "label": 1,
+        "writer": 2
+      }
+    ]
+  },
+  "writers": [
+    "Writer A",
+    "Writer B"
+  ],
+  "churro_block": 24,
+  "selection_seed": 42,
+  "publication_examples": [
+    {
+      "page_id": "Ms_Cl_IV_035_011",
+      "line_id": "Ms_Cl_IV_035_011_15",
+      "writer": "Writer A",
+      "figure": "01-writer-a.png",
+      "maps": "01-writer-a.npz",
+      "probabilities": {
+        "churro": [
+          0.9999977350234985,
+          2.241152287751902e-06
+        ],
+        "resnet18": [
+          0.9992395639419556,
+          0.0007604383863508701
+        ],
+        "resnet50": [
+          0.9999954700469971,
+          4.501195689954329e-06
+        ],
+        "swin_tiny": [
+          0.9999991655349731,
+          8.748779691813979e-07
+        ]
+      }
+    },
+    {
+      "page_id": "Ms_Cl_IV_035_049",
+      "line_id": "Ms_Cl_IV_035_049_20",
+      "writer": "Writer B",
+      "figure": "05-writer-b.png",
+      "maps": "05-writer-b.npz",
+      "probabilities": {
+        "churro": [
+          0.0074895392172038555,
+          0.9925104379653931
+        ],
+        "resnet18": [
+          0.00019699013500940055,
+          0.9998030066490173
+        ],
+        "resnet50": [
+          5.128582003521842e-10,
+          1.0
+        ],
+        "swin_tiny": [
+          3.504092849215823e-10,
+          1.0
+        ]
+      }
+    }
+  ],
+  "lines": [
+    {
+      "page_id": "Ms_Cl_IV_035_011",
+      "line_id": "Ms_Cl_IV_035_011_15",
+      "writer": "Writer A",
+      "figure": "01-writer-a.png",
+      "maps": "01-writer-a.npz",
+      "probabilities": {
+        "churro": [
+          0.9999977350234985,
+          2.241152287751902e-06
+        ],
+        "resnet18": [
+          0.9992395639419556,
+          0.0007604383863508701
+        ],
+        "resnet50": [
+          0.9999954700469971,
+          4.501195689954329e-06
+        ],
+        "swin_tiny": [
+          0.9999991655349731,
+          8.748779691813979e-07
+        ]
+      }
+    },
+    {
+      "page_id": "Ms_Cl_IV_035_011",
+      "line_id": "Ms_Cl_IV_035_011_38",
+      "writer": "Writer A",
+      "figure": "02-writer-a.png",
+      "maps": "02-writer-a.npz",
+      "probabilities": {
+        "churro": [
+          0.9999407529830933,
+          5.928295286139473e-05
+        ],
+        "resnet18": [
+          0.994170606136322,
+          0.005829358473420143
+        ],
+        "resnet50": [
+          0.9996544122695923,
+          0.0003455570840742439
+        ],
+        "swin_tiny": [
+          0.9999788999557495,
+          2.1112342437845655e-05
+        ]
+      }
+    },
+    {
+      "page_id": "Ms_Cl_IV_035_021",
+      "line_id": "Ms_Cl_IV_035_021_41",
+      "writer": "Writer A",
+      "figure": "03-writer-a.png",
+      "maps": "03-writer-a.npz",
+      "probabilities": {
+        "churro": [
+          0.9999926090240479,
+          7.380175702564884e-06
+        ],
+        "resnet18": [
+          0.9971049427986145,
+          0.002895103767514229
+        ],
+        "resnet50": [
+          0.9996944665908813,
+          0.00030557290301658213
+        ],
+        "swin_tiny": [
+          0.9999973773956299,
+          2.644930418682634e-06
+        ]
+      }
+    },
+    {
+      "page_id": "Ms_Cl_IV_035_033",
+      "line_id": "Ms_Cl_IV_035_033_6",
+      "writer": "Writer B",
+      "figure": "04-writer-b.png",
+      "maps": "04-writer-b.npz",
+      "probabilities": {
+        "churro": [
+          0.006968142930418253,
+          0.9930318593978882
+        ],
+        "resnet18": [
+          0.000739544746465981,
+          0.9992604851722717
+        ],
+        "resnet50": [
+          2.381539132567667e-10,
+          1.0
+        ],
+        "swin_tiny": [
+          6.698904209123668e-10,
+          1.0
+        ]
+      }
+    },
+    {
+      "page_id": "Ms_Cl_IV_035_049",
+      "line_id": "Ms_Cl_IV_035_049_20",
+      "writer": "Writer B",
+      "figure": "05-writer-b.png",
+      "maps": "05-writer-b.npz",
+      "probabilities": {
+        "churro": [
+          0.0074895392172038555,
+          0.9925104379653931
+        ],
+        "resnet18": [
+          0.00019699013500940055,
+          0.9998030066490173
+        ],
+        "resnet50": [
+          5.128582003521842e-10,
+          1.0
+        ],
+        "swin_tiny": [
+          3.504092849215823e-10,
+          1.0
+        ]
+      }
+    },
+    {
+      "page_id": "Ms_Cl_IV_035_079",
+      "line_id": "Ms_Cl_IV_035_079_42",
+      "writer": "Writer B",
+      "figure": "06-writer-b.png",
+      "maps": "06-writer-b.npz",
+      "probabilities": {
+        "churro": [
+          0.007855592295527458,
+          0.9921444654464722
+        ],
+        "resnet18": [
+          0.003327803686261177,
+          0.9966721534729004
+        ],
+        "resnet50": [
+          0.005718151107430458,
+          0.9942818880081177
+        ],
+        "swin_tiny": [
+          1.416614159310825e-09,
+          1.0
+        ]
+      }
+    }
+  ]
+}

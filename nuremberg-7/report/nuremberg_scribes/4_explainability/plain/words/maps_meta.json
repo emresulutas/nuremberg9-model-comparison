@@ -1,0 +1,4292 @@
+[
+ {
+  "title": "vns S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S1",
+  "scribe": 0,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "der S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "der S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "der S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "der S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S2",
+  "scribe": 1,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S6",
+  "scribe": 2,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S6",
+  "scribe": 2,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S6",
+  "scribe": 2,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S6",
+  "scribe": 2,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S6",
+  "scribe": 2,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S6",
+  "scribe": 2,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "der S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S1",
+  "scribe": 0,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S6",
+  "scribe": 2,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S6",
+  "scribe": 2,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S6",
+  "scribe": 2,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S2",
+  "scribe": 1,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "der S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S2",
+  "scribe": 1,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "der S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "der S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S2",
+  "scribe": 1,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S2",
+  "scribe": 1,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S2",
+  "scribe": 1,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S2",
+  "scribe": 1,
+  "kind": "correct"
+ },
+ {
+  "title": "der S2",
+  "scribe": 1,
+  "kind": "correct"
+ },
+ {
+  "title": "der S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "der S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "der S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "der S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S6",
+  "scribe": 2,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S6",
+  "scribe": 2,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S6",
+  "scribe": 2,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S6",
+  "scribe": 2,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S6",
+  "scribe": 2,
+  "kind": "correct"
+ },
+ {
+  "title": "der S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S6",
+  "scribe": 2,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S6",
+  "scribe": 2,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S6",
+  "scribe": 2,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "der S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "der S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "der S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "der S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S1",
+  "scribe": 0,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "der S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "der S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S2",
+  "scribe": 1,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S2",
+  "scribe": 1,
+  "kind": "correct"
+ },
+ {
+  "title": "der S2",
+  "scribe": 1,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S2",
+  "scribe": 1,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S6",
+  "scribe": 2,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S8",
+  "scribe": 4,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "der S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "der S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "der S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "der S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "der S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S1",
+  "scribe": 0,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S2",
+  "scribe": 1,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S2",
+  "scribe": 1,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S2",
+  "scribe": 1,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S8",
+  "scribe": 4,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S8",
+  "scribe": 4,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S8",
+  "scribe": 4,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S8",
+  "scribe": 4,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S8",
+  "scribe": 4,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S1",
+  "scribe": 0,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S8",
+  "scribe": 4,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S8",
+  "scribe": 4,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S8",
+  "scribe": 4,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S8",
+  "scribe": 4,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S8",
+  "scribe": 4,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S8",
+  "scribe": 4,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S8",
+  "scribe": 4,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S8",
+  "scribe": 4,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S8",
+  "scribe": 4,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "der S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S2",
+  "scribe": 1,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S2",
+  "scribe": 1,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S2",
+  "scribe": 1,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S2",
+  "scribe": 1,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S2",
+  "scribe": 1,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "der S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S8",
+  "scribe": 4,
+  "kind": "correct"
+ },
+ {
+  "title": "der S8",
+  "scribe": 4,
+  "kind": "correct"
+ },
+ {
+  "title": "der S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S1",
+  "scribe": 0,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S8",
+  "scribe": 4,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S8",
+  "scribe": 4,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S8",
+  "scribe": 4,
+  "kind": "correct"
+ },
+ {
+  "title": "der S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S8",
+  "scribe": 4,
+  "kind": "correct"
+ },
+ {
+  "title": "der S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "der S7",
+  "scribe": 3,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S8",
+  "scribe": 4,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S8",
+  "scribe": 4,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S8",
+  "scribe": 4,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S8",
+  "scribe": 4,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S7",
+  "scribe": 3,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S1",
+  "scribe": 0,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S8",
+  "scribe": 4,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S9",
+  "scribe": 5,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "der S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S9",
+  "scribe": 5,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S9",
+  "scribe": 5,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "der S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S1",
+  "scribe": 0,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S1",
+  "scribe": 0,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S9",
+  "scribe": 5,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "der S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S8",
+  "scribe": 4,
+  "kind": "correct"
+ },
+ {
+  "title": "der S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "der S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "der S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S8",
+  "scribe": 4,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S8",
+  "scribe": 4,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S8",
+  "scribe": 4,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "der S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "der S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "der S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S1",
+  "scribe": 0,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "der S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "der S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "der S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "der S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S1",
+  "scribe": 0,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "der S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S9",
+  "scribe": 5,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "der S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S9",
+  "scribe": 5,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "der S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S9",
+  "scribe": 5,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S9",
+  "scribe": 5,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S9",
+  "scribe": 5,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "der S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "der S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "der S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S9",
+  "scribe": 5,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "der S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "der S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S9",
+  "scribe": 5,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "der S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "der S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "der S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "der S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S9",
+  "scribe": 5,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "der S9",
+  "scribe": 5,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S2",
+  "scribe": 1,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S2",
+  "scribe": 1,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "der S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "der S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "der S9",
+  "scribe": 5,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "der S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S10",
+  "scribe": 6,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S10",
+  "scribe": 6,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S10",
+  "scribe": 6,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S10",
+  "scribe": 6,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S10",
+  "scribe": 6,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S10",
+  "scribe": 6,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S10",
+  "scribe": 6,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "der S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "der S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "der S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "der S1",
+  "scribe": 0,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "der S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S1",
+  "scribe": 0,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S10",
+  "scribe": 6,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S10",
+  "scribe": 6,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S10",
+  "scribe": 6,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S10",
+  "scribe": 6,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S10",
+  "scribe": 6,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S10",
+  "scribe": 6,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S10",
+  "scribe": 6,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S10",
+  "scribe": 6,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S10",
+  "scribe": 6,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S10",
+  "scribe": 6,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "der S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "der S1",
+  "scribe": 0,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "der S9",
+  "scribe": 5,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "der S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "der S9",
+  "scribe": 5,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vnd S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "wir S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "vns S10",
+  "scribe": 6,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S10",
+  "scribe": 6,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S10",
+  "scribe": 6,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S10",
+  "scribe": 6,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S10",
+  "scribe": 6,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S10",
+  "scribe": 6,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S10",
+  "scribe": 6,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S10",
+  "scribe": 6,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S10",
+  "scribe": 6,
+  "kind": "mistake"
+ },
+ {
+  "title": "vns S10",
+  "scribe": 6,
+  "kind": "mistake"
+ },
+ {
+  "title": "da\u0292 S10",
+  "scribe": 6,
+  "kind": "mistake"
+ },
+ {
+  "title": "vnd S10",
+  "scribe": 6,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S10",
+  "scribe": 6,
+  "kind": "mistake"
+ },
+ {
+  "title": "wir S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "der S1",
+  "scribe": 0,
+  "kind": "mistake"
+ },
+ {
+  "title": "der S1",
+  "scribe": 0,
+  "kind": "correct"
+ },
+ {
+  "title": "der S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S9",
+  "scribe": 5,
+  "kind": "correct"
+ },
+ {
+  "title": "da\u0292 S9",
+  "scribe": 5,
+  "kind": "mistake"
+ }
+]

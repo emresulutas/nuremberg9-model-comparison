@@ -1,0 +1,95 @@
+{
+ "scribes": [
+  1,
+  2,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "summary": {
+  "blk8": {
+   "best_epoch": 41,
+   "val_balanced_accuracy": 0.8316895260129751,
+   "val_macro_f1": 0.8646615859028061,
+   "test_balanced_accuracy": 0.8346659499738637,
+   "test_macro_f1": 0.8557551612781217
+  },
+  "blk16": {
+   "best_epoch": 32,
+   "val_balanced_accuracy": 0.8795271313132914,
+   "val_macro_f1": 0.9067933204894777,
+   "test_balanced_accuracy": 0.8979801168235546,
+   "test_macro_f1": 0.9111588644273206
+  },
+  "blk24": {
+   "best_epoch": 14,
+   "val_balanced_accuracy": 0.8715125100896024,
+   "val_macro_f1": 0.8954042777221728,
+   "test_balanced_accuracy": 0.8811997271603156,
+   "test_macro_f1": 0.9043306569068442
+  },
+  "blk32": {
+   "best_epoch": 29,
+   "val_balanced_accuracy": 0.8331912674450888,
+   "val_macro_f1": 0.8652864170152638,
+   "test_balanced_accuracy": 0.8330288275989232,
+   "test_macro_f1": 0.8596103493017005
+  },
+  "out": {
+   "best_epoch": 21,
+   "val_balanced_accuracy": 0.8268829953544126,
+   "val_macro_f1": 0.8543791324572405,
+   "test_balanced_accuracy": 0.821898750579716,
+   "test_macro_f1": 0.8533926266915844
+  }
+ },
+ "band_shortcut_baseline": {
+  "val": {
+   "line_accuracy": 0.5927,
+   "balanced_accuracy": 0.3026
+  },
+  "test": {
+   "line_accuracy": 0.5464,
+   "balanced_accuracy": 0.2746
+  },
+  "band_majority_scribe": {
+   "Band5": 9,
+   "Band3": 7,
+   "Band4": 9,
+   "Band2": 1
+  }
+ },
+ "dropped_nonfinite_lines": {
+  "train": 0,
+  "val": 0,
+  "test": 0
+ },
+ "run": {
+  "git_commit": "8eef9efc691523223f074cf9f3813230df4360ca",
+  "git_dirty": true,
+  "timestamp": "2026-10-27T09:22:54+00:00",
+  "config": {
+   "features": "features/churro_v1",
+   "split_json": "docs/split_v1.json",
+   "out": "experiments/01_churro_probe/results/v1",
+   "layers": [
+    "blk8",
+    "blk16",
+    "blk24",
+    "blk32",
+    "out"
+   ],
+   "epochs": 200,
+   "batch": 512,
+   "lr": 0.001,
+   "weight_decay": 0.0001,
+   "lr_patience": 3,
+   "stop_patience": 10,
+   "class_weights": false,
+   "seed": 42,
+   "device": "cpu"
+  }
+ }
+}

@@ -1,0 +1,110 @@
+{
+  "version": "basic",
+  "pages": 1711,
+  "unique_page_ids": 1711,
+  "pages_missing_image": 0,
+  "lines_total_single_scribe": 50517,
+  "lines_multi_scribe": 250,
+  "lines_without_label": 202,
+  "lines_per_page_median": 29,
+  "scribes": {
+    "1": {
+      "lines": 18020,
+      "share": 0.3567,
+      "pages": 788,
+      "lines_by_band": {
+        "Band2": 4827,
+        "Band3": 5124,
+        "Band4": 2318,
+        "Band5": 5751
+      }
+    },
+    "2": {
+      "lines": 2008,
+      "share": 0.0397,
+      "pages": 116,
+      "lines_by_band": {
+        "Band2": 714,
+        "Band3": 1173,
+        "Band4": 59,
+        "Band5": 62
+      }
+    },
+    "6": {
+      "lines": 1533,
+      "share": 0.0303,
+      "pages": 112,
+      "lines_by_band": {
+        "Band2": 642,
+        "Band3": 891
+      }
+    },
+    "7": {
+      "lines": 9453,
+      "share": 0.1871,
+      "pages": 423,
+      "lines_by_band": {
+        "Band2": 1988,
+        "Band3": 7465
+      }
+    },
+    "8": {
+      "lines": 1848,
+      "share": 0.0366,
+      "pages": 97,
+      "lines_by_band": {
+        "Band2": 16,
+        "Band3": 1459,
+        "Band4": 373
+      }
+    },
+    "9": {
+      "lines": 17352,
+      "share": 0.3435,
+      "pages": 717,
+      "lines_by_band": {
+        "Band4": 5635,
+        "Band5": 11717
+      }
+    },
+    "10": {
+      "lines": 164,
+      "share": 0.0032,
+      "pages": 12,
+      "lines_by_band": {
+        "Band5": 164
+      }
+    },
+    "11": {
+      "lines": 92,
+      "share": 0.0018,
+      "pages": 5,
+      "lines_by_band": {
+        "Band5": 92
+      }
+    },
+    "12": {
+      "lines": 45,
+      "share": 0.0009,
+      "pages": 3,
+      "lines_by_band": {
+        "Band5": 45
+      }
+    },
+    "13": {
+      "lines": 2,
+      "share": 0.0,
+      "pages": 1,
+      "lines_by_band": {
+        "Band4": 2
+      }
+    }
+  },
+  "pages_by_number_of_scribes": {
+    "0": 22,
+    "1": 1140,
+    "2": 515,
+    "3": 32,
+    "4": 2
+  }
+}

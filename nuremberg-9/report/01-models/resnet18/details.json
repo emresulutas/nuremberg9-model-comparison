@@ -1,0 +1,255 @@
+{
+  "model": "resnet18",
+  "line_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "word_seeds": [
+    42,
+    43,
+    44
+  ],
+  "augmentation": {
+    "original": {
+      "accuracy": {
+        "mean": 0.9702200104766894,
+        "sd": 0.0034914657798811996
+      },
+      "balanced_accuracy": {
+        "mean": 0.9021644397814027,
+        "sd": 0.010892528205969976
+      },
+      "macro_f1": {
+        "mean": 0.8998865721515292,
+        "sd": 0.008489589365091286
+      }
+    },
+    "augmented": {
+      "accuracy": {
+        "mean": 0.9655316919853327,
+        "sd": 0.0025282136783569245
+      },
+      "balanced_accuracy": {
+        "mean": 0.9076577931220031,
+        "sd": 0.014363845906709947
+      },
+      "macro_f1": {
+        "mean": 0.8963748713396573,
+        "sd": 0.019309460719558504
+      }
+    }
+  },
+  "word_vs_line": {
+    "test_lines": 7094,
+    "test_words": 59740,
+    "single_word": {
+      "accuracy": 0.9726648811516572,
+      "balanced_accuracy": 0.8820137922551369,
+      "macro_f1": 0.8966416382406273
+    },
+    "word_vote": {
+      "accuracy": 0.9847758669297998,
+      "balanced_accuracy": 0.9498619681142464,
+      "macro_f1": 0.942970531007111
+    },
+    "whole_line": {
+      "accuracy": 0.975049337468283,
+      "balanced_accuracy": 0.9282841271001554,
+      "macro_f1": 0.9253432890558178
+    }
+  },
+  "error_overlap": {
+    "only_whole_line_wrong": 87,
+    "only_word_vote_wrong": 18,
+    "both_wrong": 90,
+    "both_right": 6899,
+    "mcnemar_exact_p": 4.946255984389221e-12,
+    "line_vs_line": {
+      "pairs": 10,
+      "disagreement_mean": 0.024133070200169155,
+      "error_jaccard_mean": 0.48031344402055104
+    },
+    "word_vs_word": {
+      "pairs": 3,
+      "disagreement_mean": 0.0073301381449111915,
+      "error_jaccard_mean": 0.6572524882815535
+    },
+    "word_vs_line": {
+      "pairs": 15,
+      "disagreement_mean": 0.020900291326003195,
+      "error_jaccard_mean": 0.4148713554117895
+    }
+  },
+  "ensemble": {
+    "whole_line": {
+      "runs_or_pairs": 5,
+      "accuracy": {
+        "mean": 0.9724837891175641,
+        "sd": 0.0032458517309222616
+      },
+      "balanced_accuracy": {
+        "mean": 0.9171830392130994,
+        "sd": 0.01301136673450362
+      },
+      "macro_f1": {
+        "mean": 0.9105004569845822,
+        "sd": 0.010545670756240895
+      }
+    },
+    "word_vote": {
+      "runs_or_pairs": 3,
+      "accuracy": {
+        "mean": 0.9845409266046424,
+        "sd": 0.0008015563438226001
+      },
+      "balanced_accuracy": {
+        "mean": 0.9538462993178042,
+        "sd": 0.009716810928960644
+      },
+      "macro_f1": {
+        "mean": 0.9456686472371781,
+        "sd": 0.002393017421317903
+      }
+    },
+    "line_plus_line_control": {
+      "runs_or_pairs": 10,
+      "accuracy": {
+        "mean": 0.9773611502678318,
+        "sd": 0.0015156109451046622
+      },
+      "balanced_accuracy": {
+        "mean": 0.9298317665582916,
+        "sd": 0.004856605591750194
+      },
+      "macro_f1": {
+        "mean": 0.9268138768786794,
+        "sd": 0.004293553346058758
+      }
+    },
+    "word_plus_word_control": {
+      "runs_or_pairs": 3,
+      "accuracy": {
+        "mean": 0.9854806879052719,
+        "sd": 0.0005082536334175298
+      },
+      "balanced_accuracy": {
+        "mean": 0.9483724898464237,
+        "sd": 0.0005406693036251868
+      },
+      "macro_f1": {
+        "mean": 0.9434416241247172,
+        "sd": 0.002389836091906936
+      }
+    },
+    "half_and_half": {
+      "runs_or_pairs": 15,
+      "accuracy": {
+        "mean": 0.9853679165491963,
+        "sd": 0.000581698472749802
+      },
+      "balanced_accuracy": {
+        "mean": 0.9506679951298816,
+        "sd": 0.006497259530757715
+      },
+      "macro_f1": {
+        "mean": 0.9519917713852,
+        "sd": 0.007018261770960256
+      }
+    },
+    "validation_weight": {
+      "runs_or_pairs": 15,
+      "accuracy": {
+        "mean": 0.9850765905460012,
+        "sd": 0.0005759769773465339
+      },
+      "balanced_accuracy": {
+        "mean": 0.950796035770314,
+        "sd": 0.006430763262253128
+      },
+      "macro_f1": {
+        "mean": 0.9505084048839556,
+        "sd": 0.005691139133082653
+      }
+    },
+    "chosen_weights": [
+      {
+        "line_seed": 42,
+        "word_seed": 42,
+        "word_weight_from_validation": 1.0
+      },
+      {
+        "line_seed": 42,
+        "word_seed": 43,
+        "word_weight_from_validation": 0.45
+      },
+      {
+        "line_seed": 42,
+        "word_seed": 44,
+        "word_weight_from_validation": 0.8
+      },
+      {
+        "line_seed": 43,
+        "word_seed": 42,
+        "word_weight_from_validation": 0.9
+      },
+      {
+        "line_seed": 43,
+        "word_seed": 43,
+        "word_weight_from_validation": 0.45
+      },
+      {
+        "line_seed": 43,
+        "word_seed": 44,
+        "word_weight_from_validation": 0.35000000000000003
+      },
+      {
+        "line_seed": 44,
+        "word_seed": 42,
+        "word_weight_from_validation": 0.9500000000000001
+      },
+      {
+        "line_seed": 44,
+        "word_seed": 43,
+        "word_weight_from_validation": 0.5
+      },
+      {
+        "line_seed": 44,
+        "word_seed": 44,
+        "word_weight_from_validation": 0.75
+      },
+      {
+        "line_seed": 45,
+        "word_seed": 42,
+        "word_weight_from_validation": 0.9500000000000001
+      },
+      {
+        "line_seed": 45,
+        "word_seed": 43,
+        "word_weight_from_validation": 0.45
+      },
+      {
+        "line_seed": 45,
+        "word_seed": 44,
+        "word_weight_from_validation": 0.75
+      },
+      {
+        "line_seed": 46,
+        "word_seed": 42,
+        "word_weight_from_validation": 0.9500000000000001
+      },
+      {
+        "line_seed": 46,
+        "word_seed": 43,
+        "word_weight_from_validation": 0.5
+      },
+      {
+        "line_seed": 46,
+        "word_seed": 44,
+        "word_weight_from_validation": 0.30000000000000004
+      }
+    ]
+  }
+}

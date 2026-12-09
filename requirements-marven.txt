@@ -1,0 +1,4 @@
+# Shared experiment requirements plus MarVen's transitive imports.
+-r requirements.txt
+scipy
+opencv-python-headless

@@ -11,3 +11,5 @@
 The PNG figures and result tables are included in these folders. The source runs for this export are in nuremberg-9/experiments.
 
 [See one handwritten line from each writer](04-writer-lines/README.md)
+
+[Training-duration figure](../docs/paper/training-time.png) · [Publication navigation](../../docs/RESULTS_GUIDE.md)

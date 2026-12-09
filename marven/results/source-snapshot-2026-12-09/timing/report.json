@@ -1,0 +1,21 @@
+{
+  "stage": "report",
+  "seed": 42,
+  "started_utc": "2026-12-02T14:35:14.045066+00:00",
+  "elapsed_seconds": 14.002476433292031,
+  "gpu_ids": [],
+  "command": [
+    "/HDD2/esulutas/envs/churro-comparison/bin/python",
+    "-B",
+    "/home/esulutas/churro-nuremberg-comparison/marven/report.py",
+    "final",
+    "--cache-dir",
+    "/home/esulutas/churro-nuremberg-comparison/cache/marven-lines",
+    "--run-dir",
+    "/home/esulutas/churro-nuremberg-comparison/cache/marven-paper",
+    "--out",
+    "/home/esulutas/churro-nuremberg-comparison/marven/report"
+  ],
+  "status": "completed",
+  "returncode": 0
+}

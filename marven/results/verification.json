@@ -1,0 +1,11 @@
+{
+  "status": "verified",
+  "seed": 42,
+  "block": 24,
+  "png_count": 54,
+  "split_lines": {
+    "train": 2353,
+    "val": 536,
+    "test": 561
+  }
+}

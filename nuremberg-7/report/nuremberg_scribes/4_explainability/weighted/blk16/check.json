@@ -1,0 +1,20 @@
+{
+ "max_sum_error": 3.814697265625e-06,
+ "max_grad_error": 0.0,
+ "pred_differs_from_stored": 0,
+ "lines": 35,
+ "attention_captured": true,
+ "ink_correlation": {
+  "evidence": 0.19733725260983673,
+  "cam": 0.2197200973492565,
+  "attention": 0.5606000397693557
+ },
+ "grad_vs_closed_form": "max relative error of autograd gradient vs diff/std/n at block 16",
+ "ink_overlap_top20": {
+  "top_fraction": 0.2,
+  "chance": 0.45631577828788955,
+  "evidence": 0.6225332803413273,
+  "cam": 0.6764522054903929,
+  "attention": 0.8459718370924639
+ }
+}

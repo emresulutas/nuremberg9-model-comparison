@@ -1,0 +1,119 @@
+{
+  "test_subset": "unseen_pages",
+  "n_test_lines": 561,
+  "writer_names": [
+    "Writer A",
+    "Writer B"
+  ],
+  "models": {
+    "churro": {
+      "accuracy": 0.982174688057041,
+      "balanced_accuracy": 0.987146529562982,
+      "macro_f1": 0.9793652895480226,
+      "support_per_scribe": [
+        172,
+        389
+      ],
+      "recall_per_scribe": [
+        1.0,
+        0.974293059125964
+      ],
+      "confusion_matrix": [
+        [
+          172,
+          0
+        ],
+        [
+          10,
+          379
+        ]
+      ]
+    },
+    "resnet18": {
+      "accuracy": 0.9946524064171123,
+      "balanced_accuracy": 0.9961439588688946,
+      "macro_f1": 0.9937417495584271,
+      "support_per_scribe": [
+        172,
+        389
+      ],
+      "recall_per_scribe": [
+        1.0,
+        0.9922879177377892
+      ],
+      "confusion_matrix": [
+        [
+          172,
+          0
+        ],
+        [
+          3,
+          386
+        ]
+      ]
+    },
+    "resnet50": {
+      "accuracy": 0.9910873440285205,
+      "balanced_accuracy": 0.993573264781491,
+      "macro_f1": 0.98960252356576,
+      "support_per_scribe": [
+        172,
+        389
+      ],
+      "recall_per_scribe": [
+        1.0,
+        0.987146529562982
+      ],
+      "confusion_matrix": [
+        [
+          172,
+          0
+        ],
+        [
+          5,
+          384
+        ]
+      ]
+    },
+    "swin_tiny": {
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0,
+      "support_per_scribe": [
+        172,
+        389
+      ],
+      "recall_per_scribe": [
+        1.0,
+        1.0
+      ],
+      "confusion_matrix": [
+        [
+          172,
+          0
+        ],
+        [
+          0,
+          389
+        ]
+      ]
+    }
+  },
+  "differences_from_churro_pp": {
+    "resnet18": {
+      "macro_f1": 1.437646001040449,
+      "balanced_accuracy": 0.899742930591263,
+      "accuracy": 1.2477718360071277
+    },
+    "resnet50": {
+      "macro_f1": 1.023723401773735,
+      "balanced_accuracy": 0.6426735218509005,
+      "accuracy": 0.89126559714795
+    },
+    "swin_tiny": {
+      "macro_f1": 2.06347104519774,
+      "balanced_accuracy": 1.285347043701801,
+      "accuracy": 1.7825311942959
+    }
+  }
+}

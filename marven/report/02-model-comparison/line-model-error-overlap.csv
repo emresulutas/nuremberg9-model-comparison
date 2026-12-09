@@ -1,0 +1,17 @@
+wrong_models,models_wrong,lines
+,0,544
+CHURRO-3B,1,10
+ResNet18,1,2
+CHURRO-3B + ResNet18,2,0
+ResNet50,1,4
+CHURRO-3B + ResNet50,2,0
+ResNet18 + ResNet50,2,1
+CHURRO-3B + ResNet18 + ResNet50,3,0
+Swin-Tiny,1,0
+CHURRO-3B + Swin-Tiny,2,0
+ResNet18 + Swin-Tiny,2,0
+CHURRO-3B + ResNet18 + Swin-Tiny,3,0
+ResNet50 + Swin-Tiny,2,0
+CHURRO-3B + ResNet50 + Swin-Tiny,3,0
+ResNet18 + ResNet50 + Swin-Tiny,3,0
+CHURRO-3B + ResNet18 + ResNet50 + Swin-Tiny,4,0

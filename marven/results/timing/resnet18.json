@@ -1,0 +1,28 @@
+{
+  "stage": "resnet18",
+  "seed": 42,
+  "started_utc": "2026-12-02T10:54:23.168575+00:00",
+  "elapsed_seconds": 834.1263938965276,
+  "gpu_ids": [
+    2
+  ],
+  "command": [
+    "/HDD2/esulutas/envs/churro-comparison/bin/python",
+    "-B",
+    "/home/esulutas/churro-nuremberg-comparison/marven/baseline.py",
+    "--model",
+    "resnet18",
+    "--cache-dir",
+    "/home/esulutas/churro-nuremberg-comparison/cache/marven-lines",
+    "--out",
+    "/home/esulutas/churro-nuremberg-comparison/cache/marven-paper/seed-42/resnet18",
+    "--input-view",
+    "whole_line",
+    "--device",
+    "cuda",
+    "--seed",
+    "42"
+  ],
+  "status": "completed",
+  "returncode": 0
+}

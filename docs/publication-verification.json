@@ -1,0 +1,70 @@
+{
+  "status": "verified",
+  "seed": 42,
+  "selected_block": 24,
+  "checked_heads": 32,
+  "split_pages": {
+    "train": 55,
+    "val": 12,
+    "test": 13
+  },
+  "checked_png_files": 640,
+  "checked_relative_links": 464,
+  "checked_python_files": 65,
+  "reference_hashes": 11,
+  "scores": {
+    "churro": {
+      "val": {
+        "macro_f1": 0.9937851469650414,
+        "balanced_accuracy": 0.9944348983730398,
+        "accuracy": 0.9944029850746269
+      },
+      "test": {
+        "macro_f1": 0.9793652895480226,
+        "balanced_accuracy": 0.987146529562982,
+        "accuracy": 0.982174688057041
+      }
+    },
+    "resnet18": {
+      "val": {
+        "macro_f1": 0.9958513289679407,
+        "balanced_accuracy": 0.9958513289679407,
+        "accuracy": 0.996268656716418
+      },
+      "test": {
+        "macro_f1": 0.9937417495584271,
+        "balanced_accuracy": 0.9961439588688946,
+        "accuracy": 0.9946524064171123
+      }
+    },
+    "resnet50": {
+      "val": {
+        "macro_f1": 0.989695121716762,
+        "balanced_accuracy": 0.9929178470254958,
+        "accuracy": 0.9906716417910447
+      },
+      "test": {
+        "macro_f1": 0.98960252356576,
+        "balanced_accuracy": 0.993573264781491,
+        "accuracy": 0.9910873440285205
+      }
+    },
+    "swin_tiny": {
+      "val": {
+        "macro_f1": 0.9874531835205993,
+        "balanced_accuracy": 0.9836065573770492,
+        "accuracy": 0.9888059701492538
+      },
+      "test": {
+        "macro_f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "accuracy": 1.0
+      }
+    }
+  },
+  "limitations": [
+    "Saved probabilities checked; no fresh model inference.",
+    "Raw images, heavyweight checkpoints and feature caches are external.",
+    "Historical extra Nuremberg condition grid remains incomplete."
+  ]
+}

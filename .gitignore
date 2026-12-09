@@ -35,3 +35,6 @@ Thumbs.db
 .env
 *.pem
 id_rsa*
+
+# External MarVen data
+/datasets/marven/

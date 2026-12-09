@@ -1,0 +1,151 @@
+{
+  "version": "marven-style0-style1",
+  "mode": "fresh",
+  "scribes": [
+    1,
+    2
+  ],
+  "writer_names": [
+    "Writer A",
+    "Writer B"
+  ],
+  "seed": 42,
+  "fractions": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "splits": {
+    "train": [
+      "Ms_Cl_IV_035_001",
+      "Ms_Cl_IV_035_003",
+      "Ms_Cl_IV_035_004",
+      "Ms_Cl_IV_035_005",
+      "Ms_Cl_IV_035_006",
+      "Ms_Cl_IV_035_008",
+      "Ms_Cl_IV_035_009",
+      "Ms_Cl_IV_035_010",
+      "Ms_Cl_IV_035_012",
+      "Ms_Cl_IV_035_013",
+      "Ms_Cl_IV_035_014",
+      "Ms_Cl_IV_035_015",
+      "Ms_Cl_IV_035_019",
+      "Ms_Cl_IV_035_022",
+      "Ms_Cl_IV_035_023",
+      "Ms_Cl_IV_035_024",
+      "Ms_Cl_IV_035_025",
+      "Ms_Cl_IV_035_027",
+      "Ms_Cl_IV_035_028",
+      "Ms_Cl_IV_035_030",
+      "Ms_Cl_IV_035_031",
+      "Ms_Cl_IV_035_032",
+      "Ms_Cl_IV_035_034",
+      "Ms_Cl_IV_035_035",
+      "Ms_Cl_IV_035_036",
+      "Ms_Cl_IV_035_037",
+      "Ms_Cl_IV_035_038",
+      "Ms_Cl_IV_035_040",
+      "Ms_Cl_IV_035_043",
+      "Ms_Cl_IV_035_044",
+      "Ms_Cl_IV_035_045",
+      "Ms_Cl_IV_035_046",
+      "Ms_Cl_IV_035_047",
+      "Ms_Cl_IV_035_048",
+      "Ms_Cl_IV_035_050",
+      "Ms_Cl_IV_035_051",
+      "Ms_Cl_IV_035_054",
+      "Ms_Cl_IV_035_055",
+      "Ms_Cl_IV_035_059",
+      "Ms_Cl_IV_035_060",
+      "Ms_Cl_IV_035_062",
+      "Ms_Cl_IV_035_063",
+      "Ms_Cl_IV_035_064",
+      "Ms_Cl_IV_035_065",
+      "Ms_Cl_IV_035_066",
+      "Ms_Cl_IV_035_067",
+      "Ms_Cl_IV_035_070",
+      "Ms_Cl_IV_035_071",
+      "Ms_Cl_IV_035_072",
+      "Ms_Cl_IV_035_073",
+      "Ms_Cl_IV_035_074",
+      "Ms_Cl_IV_035_075",
+      "Ms_Cl_IV_035_076",
+      "Ms_Cl_IV_035_077",
+      "Ms_Cl_IV_035_080"
+    ],
+    "val": [
+      "Ms_Cl_IV_035_002",
+      "Ms_Cl_IV_035_007",
+      "Ms_Cl_IV_035_017",
+      "Ms_Cl_IV_035_018",
+      "Ms_Cl_IV_035_039",
+      "Ms_Cl_IV_035_041",
+      "Ms_Cl_IV_035_042",
+      "Ms_Cl_IV_035_052",
+      "Ms_Cl_IV_035_053",
+      "Ms_Cl_IV_035_056",
+      "Ms_Cl_IV_035_069",
+      "Ms_Cl_IV_035_078"
+    ],
+    "test": [
+      "Ms_Cl_IV_035_011",
+      "Ms_Cl_IV_035_016",
+      "Ms_Cl_IV_035_020",
+      "Ms_Cl_IV_035_021",
+      "Ms_Cl_IV_035_026",
+      "Ms_Cl_IV_035_029",
+      "Ms_Cl_IV_035_033",
+      "Ms_Cl_IV_035_049",
+      "Ms_Cl_IV_035_057",
+      "Ms_Cl_IV_035_058",
+      "Ms_Cl_IV_035_061",
+      "Ms_Cl_IV_035_068",
+      "Ms_Cl_IV_035_079"
+    ]
+  },
+  "summary": {
+    "train": {
+      "1": {
+        "lines": 701,
+        "pages": 17
+      },
+      "2": {
+        "lines": 1652,
+        "pages": 39
+      }
+    },
+    "val": {
+      "1": {
+        "lines": 183,
+        "pages": 4
+      },
+      "2": {
+        "lines": 353,
+        "pages": 8
+      }
+    },
+    "test": {
+      "1": {
+        "lines": 172,
+        "pages": 4
+      },
+      "2": {
+        "lines": 389,
+        "pages": 9
+      }
+    }
+  },
+  "band_shortcut_baseline": {
+    "val": {
+      "line_accuracy": 0.6586,
+      "balanced_accuracy": 0.5
+    },
+    "test": {
+      "line_accuracy": 0.6934,
+      "balanced_accuracy": 0.5
+    },
+    "band_majority_scribe": {
+      "Ms_Cl_IV_035": 2
+    }
+  }
+}

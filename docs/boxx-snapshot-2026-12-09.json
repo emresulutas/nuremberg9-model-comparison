@@ -1,0 +1,162 @@
+{
+  "snapshot_date": "2026-12-09",
+  "source": "/home/esulutas/churro-nuremberg-comparison",
+  "completed_model_detail_metrics": 25,
+  "files": [
+    {
+      "path": "nuremberg-9/experiments/07_model_details/results/resnet18/aug_seed_42/metrics.json",
+      "bytes": 7188,
+      "sha256": "ca183895147c37d4f529e1a3c287c8d3442adc1945a4788aef97828cbd981f13"
+    },
+    {
+      "path": "nuremberg-9/experiments/07_model_details/results/resnet18/aug_seed_43/metrics.json",
+      "bytes": 7721,
+      "sha256": "e00605b5278cc5e8c44453a19694d3dfc6b8dd76da728e17f24d4c7c2c7733bc"
+    },
+    {
+      "path": "nuremberg-9/experiments/07_model_details/results/resnet18/aug_seed_44/metrics.json",
+      "bytes": 6517,
+      "sha256": "61c8914a005a68d3809203fa28dd2ee27bb2499de4aa5c56f004751623cde393"
+    },
+    {
+      "path": "nuremberg-9/experiments/07_model_details/results/resnet18/aug_seed_45/metrics.json",
+      "bytes": 6651,
+      "sha256": "f40ba32a5e9b1835dd5e13a7f2b972e211f18fb6c5ee5d3cd6467995a3805460"
+    },
+    {
+      "path": "nuremberg-9/experiments/07_model_details/results/resnet18/aug_seed_46/metrics.json",
+      "bytes": 8282,
+      "sha256": "af75ced58fa8f00ae893b972fb076a4fd165e3a27f54010b92aac9e84c8e1d92"
+    },
+    {
+      "path": "nuremberg-9/experiments/07_model_details/results/resnet18/word_seed_42/metrics.json",
+      "bytes": 10054,
+      "sha256": "32c5275748833c3e86691fb85279fa7217553f7cf7c70a21f6efbe613fd5ad5f"
+    },
+    {
+      "path": "nuremberg-9/experiments/07_model_details/results/resnet18/word_seed_43/metrics.json",
+      "bytes": 8935,
+      "sha256": "ff555cd88501b8b55a6f471a44f41fa4e9c8a4c20e9e74d8a282f85a7a2d2f26"
+    },
+    {
+      "path": "nuremberg-9/experiments/07_model_details/results/resnet18/word_seed_44/metrics.json",
+      "bytes": 10764,
+      "sha256": "86304092ef7b198bf732fc8be49b96ab3a397dbf170bf811b908cbd34de9864d"
+    },
+    {
+      "path": "nuremberg-9/experiments/07_model_details/results/resnet50/aug_seed_42/metrics.json",
+      "bytes": 8156,
+      "sha256": "21f3e3e32a60bbe63fbb2f7c1b9e3030127ed67916086a0a306a4d728163a7c0"
+    },
+    {
+      "path": "nuremberg-9/experiments/07_model_details/results/resnet50/aug_seed_43/metrics.json",
+      "bytes": 6782,
+      "sha256": "486ef24196f30abfc4fac3df49963793433e10b097ef693ecf37eceff4ce01bf"
+    },
+    {
+      "path": "nuremberg-9/experiments/07_model_details/results/resnet50/aug_seed_44/metrics.json",
+      "bytes": 6241,
+      "sha256": "2ea0ce15291bae56a55e542884cdb2fcbc835bc4eb1c61792ce861c2bd387952"
+    },
+    {
+      "path": "nuremberg-9/experiments/07_model_details/results/resnet50/line_seed_43/metrics.json",
+      "bytes": 8684,
+      "sha256": "2843a82b95f0e1e264f7b650eabf9b329b79d89eab0798935d3fe85460856826"
+    },
+    {
+      "path": "nuremberg-9/experiments/07_model_details/results/resnet50/line_seed_44/metrics.json",
+      "bytes": 9115,
+      "sha256": "dac1756d5a083a1026a604558946259f36eabd3c946c0ea255020dd7c2ffc08c"
+    },
+    {
+      "path": "nuremberg-9/experiments/07_model_details/results/resnet50/word_seed_42/metrics.json",
+      "bytes": 8116,
+      "sha256": "9aef58ac88370203513df9192f891de3ed824cdc2353c5528728613379a4f92f"
+    },
+    {
+      "path": "nuremberg-9/experiments/07_model_details/results/resnet50/word_seed_43/metrics.json",
+      "bytes": 11022,
+      "sha256": "8319c11b73d423df45e25ef276ce14b23a52c5c970f261cad009ef0c3382d58c"
+    },
+    {
+      "path": "nuremberg-9/experiments/07_model_details/results/resnet50/word_seed_44/metrics.json",
+      "bytes": 13396,
+      "sha256": "c2998aa2972cd56d19ff5df2492a21f585bff0b7df92060b5474be8052dba362"
+    },
+    {
+      "path": "nuremberg-9/experiments/07_model_details/results/swin_tiny/aug_seed_42/metrics.json",
+      "bytes": 7718,
+      "sha256": "e8669ad7ef11c4d83492fe92ff79f7785e1fd27b9b08454cd17e295281cbfbe8"
+    },
+    {
+      "path": "nuremberg-9/experiments/07_model_details/results/swin_tiny/aug_seed_43/metrics.json",
+      "bytes": 8397,
+      "sha256": "ec09e891a186396e5f1992c8c054e0284cfafff58c2a6d14eb2a704664706e6b"
+    },
+    {
+      "path": "nuremberg-9/experiments/07_model_details/results/swin_tiny/aug_seed_44/metrics.json",
+      "bytes": 9655,
+      "sha256": "9be20f16aa593acc8785c878e1af8a445ff0bec762535114ea096f45fc27eb76"
+    },
+    {
+      "path": "nuremberg-9/experiments/07_model_details/results/swin_tiny/line_seed_43/metrics.json",
+      "bytes": 8656,
+      "sha256": "60efeefa99c61e307a476bb83f452edf7433872b6b5bb74228b3e21bec7a4136"
+    },
+    {
+      "path": "nuremberg-9/experiments/07_model_details/results/swin_tiny/line_seed_44/metrics.json",
+      "bytes": 7010,
+      "sha256": "16ce89c7c685539d79dea638b95d73741e8fd816fef3ae2c863ea43a3fb4f451"
+    },
+    {
+      "path": "nuremberg-9/experiments/07_model_details/results/swin_tiny/line_seed_45/metrics.json",
+      "bytes": 9209,
+      "sha256": "9314195a5b105678ad6ec3b2e24e3148bef9813ca11e4c378fcb6ca197cedb72"
+    },
+    {
+      "path": "nuremberg-9/experiments/07_model_details/results/swin_tiny/word_seed_42/metrics.json",
+      "bytes": 10265,
+      "sha256": "bdc01ab39aa6c64a4019d1c38dc26ea0318371edb43c069c774b1d57b08727d9"
+    },
+    {
+      "path": "nuremberg-9/experiments/07_model_details/results/swin_tiny/word_seed_43/metrics.json",
+      "bytes": 9162,
+      "sha256": "8935f789ade201a0a1ef5a388141b860b985acb56459a7ff08313bf2f26cfe70"
+    },
+    {
+      "path": "nuremberg-9/experiments/07_model_details/results/swin_tiny/word_seed_44/metrics.json",
+      "bytes": 9447,
+      "sha256": "8fefde7514263eb3a75997081c5b52035509a56337e7aa5caa4a1ea82e547a8f"
+    },
+    {
+      "path": "docs/stats_basic.json",
+      "bytes": 1941,
+      "sha256": "64950a9eacb083ad67b4e3007d48bfd67aeecdcf67d5e55baa969f0786262bef"
+    },
+    {
+      "path": "nuremberg-9/report/01-models/resnet18/details.json",
+      "bytes": 5945,
+      "sha256": "fa498902a3a07a043a9bdc9e86ac28b544be0d621b91fc86d8a857da1efd8307"
+    },
+    {
+      "path": "nuremberg-9/report/01-models/resnet18/augmentation.png",
+      "bytes": 106900,
+      "sha256": "7540ceb4c5661f9f7d6ab4e256dcf034ea52767328a8e8c3e813e086c3d2e276"
+    },
+    {
+      "path": "nuremberg-9/report/01-models/resnet18/word-vs-line.png",
+      "bytes": 133657,
+      "sha256": "118e3c01e1251509c942cb37f3c7d357f21c6275eb02a1d25e419c31c532bb91"
+    },
+    {
+      "path": "nuremberg-9/report/01-models/resnet18/word-line-ensemble.png",
+      "bytes": 125543,
+      "sha256": "bf6668e735bd829a54b3a1f494e91dc39d2a75ce7cb86ddcb47704dbe544a56e"
+    },
+    {
+      "path": "nuremberg-9/report/01-models/resnet18/error-overlap.png",
+      "bytes": 87341,
+      "sha256": "6715214b80b56895586011cf38110ea76d7f8fa2ee6d150bd22896e536dfeeb6"
+    }
+  ]
+}

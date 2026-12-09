@@ -1,0 +1,187 @@
+{
+  "model": "resnet50",
+  "scribes": [
+    1,
+    2
+  ],
+  "best_epoch": 6,
+  "input_view": "whole_line",
+  "train_lines_per_scribe": [
+    701,
+    1652
+  ],
+  "weights": [
+    1.1406924724578857,
+    0.9083516001701355
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.18024031821079473,
+      "val_macro_f1": 0.9595160047734861,
+      "lr": 0.0003
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.02504167990435249,
+      "val_macro_f1": 0.8616019638148922,
+      "lr": 0.0003
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.004521080954146801,
+      "val_macro_f1": 0.833698873423274,
+      "lr": 0.0003
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.007509666050539288,
+      "val_macro_f1": 0.9093262724330686,
+      "lr": 0.0003
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.019760645758178555,
+      "val_macro_f1": 0.9131088350158426,
+      "lr": 0.0003
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.001094615363183044,
+      "val_macro_f1": 0.989695121716762,
+      "lr": 0.00015
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.00037064762050630285,
+      "val_macro_f1": 0.9360601225713135,
+      "lr": 0.00015
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.00025918885995821904,
+      "val_macro_f1": 0.9795182196135974,
+      "lr": 0.00015
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.000197503764833028,
+      "val_macro_f1": 0.9674633887244859,
+      "lr": 0.00015
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.00022269247746497988,
+      "val_macro_f1": 0.9856094689080916,
+      "lr": 0.00015
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.0001321908164115546,
+      "val_macro_f1": 0.989695121716762,
+      "lr": 7.5e-05
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.00010809536644918991,
+      "val_macro_f1": 0.9835741538084366,
+      "lr": 7.5e-05
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.00011119146424053175,
+      "val_macro_f1": 0.9815437589670014,
+      "lr": 7.5e-05
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.000250200135019856,
+      "val_macro_f1": 0.9835741538084366,
+      "lr": 7.5e-05
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.00010908441598294797,
+      "val_macro_f1": 0.9595160047734861,
+      "lr": 3.75e-05
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.00010421229989489139,
+      "val_macro_f1": 0.9283582089552238,
+      "lr": 3.75e-05
+    }
+  ],
+  "val": {
+    "lines": 536,
+    "accuracy": 0.9906716417910447,
+    "balanced_accuracy": 0.9929178470254958,
+    "macro_f1": 0.989695121716762,
+    "support_per_scribe": [
+      183,
+      353
+    ],
+    "recall_per_scribe": [
+      1.0,
+      0.9858356940509915
+    ],
+    "confusion_matrix": [
+      [
+        183,
+        0
+      ],
+      [
+        5,
+        348
+      ]
+    ]
+  },
+  "test": {
+    "lines": 561,
+    "accuracy": 0.9910873440285205,
+    "balanced_accuracy": 0.993573264781491,
+    "macro_f1": 0.98960252356576,
+    "support_per_scribe": [
+      172,
+      389
+    ],
+    "recall_per_scribe": [
+      1.0,
+      0.987146529562982
+    ],
+    "confusion_matrix": [
+      [
+        172,
+        0
+      ],
+      [
+        5,
+        384
+      ]
+    ]
+  },
+  "run": {
+    "git_commit": "b98b75457dceb9d4b20d0bc7096704df314e5524",
+    "git_dirty": true,
+    "timestamp": "2026-12-02T11:30:19+00:00",
+    "config": {
+      "model": "resnet50",
+      "cache_dir": "/home/esulutas/churro-nuremberg-comparison/cache/marven-lines",
+      "input_view": "whole_line",
+      "out": "/home/esulutas/churro-nuremberg-comparison/cache/marven-paper/seed-42/resnet50",
+      "batch_size": 32,
+      "max_batch_pixels": 1003520,
+      "workers": 4,
+      "epochs": 200,
+      "patience": 10,
+      "lr_patience": 3,
+      "oversample": "sqrt",
+      "beta": 0.999,
+      "lr": 0.0003,
+      "weight_decay": 0.0001,
+      "seed": 42,
+      "device": "cuda",
+      "no_pretrained": false
+    }
+  }
+}
